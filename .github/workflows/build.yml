@@ -33,7 +33,7 @@ jobs:
         echo "Section 02 completed successfully"
 
   build-03-structural:
-    name: "Section 03: Structural Design Patterns (6 projects)"
+    name: "Section 03: Structural Design Patterns (7 projects)"
     runs-on: ubuntu-latest
 
     steps:
